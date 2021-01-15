@@ -84,7 +84,7 @@ def dixonTest (data_set, confidence_interval):
 ```
 
 ### Students-T-test
-This function uses the Scipy library to calculate the T-test for the mean of one group. for the mean of one group of scores [click here to check it's doccumentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_1samp.html#scipy.stats.ttest_1samp). 
+This function uses the Scipy library to calculate the T-test for the mean of one group of scores [click here to check it's doccumentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_1samp.html#scipy.stats.ttest_1samp). 
 
 The function need a list with the data, a value to compare with the data and the confidence interval. After the calculation, the function print on screen the p-value, t-static and if you must reject the null hypothesis or not.
 
