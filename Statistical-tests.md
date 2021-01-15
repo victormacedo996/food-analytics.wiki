@@ -6,7 +6,7 @@
 ### Dixon-test
 This function apply the Dixon's test to the lowest the the highest value in the data set to identify outliers in the data. If any outlier is identified, it is automatically removed from the data set.
 
-The Dixon's confidence interval is represented inside the function as a dictionary.
+The Dixon's confidence interval is represented inside the function as a dictionary `dixon_table`
 
 #### Code
 ```Python
