@@ -18,7 +18,7 @@ _FMW in sample = (crucible tare + sample weight) - weight after calcination_
 
 _FMW in 100g = (FMW in sample * 100) / Sample weight_
 
-_FMW percentage in dry sample = (FMW in 100g * 100) / sample humidity_
+_FMW percentage in dry sample = (FMW in 100g * 100) / (100 - sample humidity)_
 
 #### Code
 ``` Python
