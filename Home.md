@@ -3,6 +3,9 @@ Welcome to the Food Analytics wiki. Here you will find more information about ho
 ## [Essentials](https://github.com/victormacedo996/food-analytics/wiki/Essentials)
 In the Essentials section of the wiki you will get more information about the core functions of the program like the getFloat function which validates the user's input to only accept decimals (float) numbers. And many others.
 
+## [Fat and oils](https://github.com/victormacedo996/food-analytics/wiki/Fats-and-oils)
+In the fat and oils section of the wiki you will get more information about the calculation of the physical chemical parameters of fats and oils. Such as the saponification index, iodine index, and more.
+
 ## [Honey](https://github.com/victormacedo996/food-analytics/wiki/Honey)
 In the Honey section of the wiki you will find information about which calculations can be done for honey like inverted sugar, sucrose and more.
 
